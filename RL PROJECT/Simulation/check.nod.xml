@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-10-10T22:23:17.394804+05:30 by Eclipse SUMO netconvert 1.27.1
+<netconvertConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <input>
+        <sumo-net-file value="Simulation\intersection.net.xml"/>
+    </input>
+
+    <output>
+        <plain-output-prefix value="Simulation\check"/>
+    </output>
+
+    <processing>
+        <geometry.min-radius.fix.railways value="false"/>
+        <geometry.avoid-overlap value="false"/>
+        <geometry.max-grade.fix value="false"/>
+        <offset.disable-normalization value="true"/>
+    </processing>
+
+    <junctions>
+        <no-turnarounds value="true"/>
+    </junctions>
+
+</netconvertConfiguration>
+-->
+
+<nodes version="1.20" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/nodes_file.xsd">
+    <location netOffset="0.00,0.00" convBoundary="-30.19,-18.84,31.30,36.98" origBoundary="-10000000000.00,-10000000000.00,10000000000.00,10000000000.00" projParameter="!"/>
+
+    <node id="J0" x="-1.52" y="7.48" type="traffic_light" tl="J0"/>
+    <node id="J1" x="-1.66" y="36.98" type="dead_end"/>
+    <node id="J2" x="31.30" y="7.48" type="dead_end"/>
+    <node id="J3" x="-1.52" y="-18.84" type="dead_end"/>
+    <node id="J4" x="-30.19" y="7.48" type="dead_end"/>
+</nodes>

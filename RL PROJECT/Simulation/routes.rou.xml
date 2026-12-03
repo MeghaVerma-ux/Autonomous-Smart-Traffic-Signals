@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes>
+    <!-- Normal car type -->
+    <vType id="car" vClass="passenger"
+           accel="2.6" decel="4.5"
+           sigma="0" length="5" maxSpeed="13.89"/>
+
+    <!-- Emergency ambulance type -->
+    <vType id="ambulance" vClass="emergency"
+           accel="3.0" decel="5.0"
+           sigma="0" length="5" maxSpeed="16.67"/>
+
+    <!-- Routes -->
+    <route id="north_south" edges="-E1 E3"/>
+    <route id="south_north" edges="-E3 E1"/>
+    <route id="east_west" edges="-E2 E0"/>
+    <route id="west_east" edges="-E0 E2"/>
+
+    <!-- Normal traffic flows -->
+    <flow id="traffic1" type="car" route="north_south"
+          begin="0" end="600" period="5"/>
+    <flow id="traffic2" type="car" route="south_north"
+          begin="0" end="600" period="6"/>
+    <flow id="traffic3" type="car" route="east_west"
+          begin="0" end="600" period="4"/>
+    <flow id="traffic4" type="car" route="west_east"
+          begin="0" end="600" period="7"/>
+
+    <!-- Emergency ambulance -->
+    <vehicle id="ambulance_1" type="ambulance"
+             route="north_south" color="red" depart="10"
+             departLane="best" departSpeed="max"/>
+</routes>
